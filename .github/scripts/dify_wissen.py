@@ -63,8 +63,10 @@ def files() -> dict[str, str]:
 def create(name: str, text: str) -> tuple[int, dict]:
     body = {"name": name, "text": text, "process_rule": {"mode": "automatic"}}
     status, info = call("GET", BASE)
-    if status == 200 and info.get("indexing_technique"):
-        return call("POST", f"{BASE}/document/create-by-text", body)
+    technique = info.get("indexing_technique") if status == 200 else None
+    if technique:
+        # Dify verlangt das Feld bei jedem Anlegen, nicht nur beim ersten Dokument.
+        return call("POST", f"{BASE}/document/create-by-text", {**body, "indexing_technique": technique})
     status, data = call("POST", f"{BASE}/document/create-by-text", {**body, "indexing_technique": "high_quality"})
     if status == 400 and data.get("code") == "provider_not_initialize":
         print("Kein Embedding-Modell in Dify → Wissen nutzt „Wirtschaftlich“ (Stichwortsuche)")
