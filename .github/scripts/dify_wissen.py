@@ -22,7 +22,9 @@ SKIP_DIRS = {".git", ".github"}
 def call(method: str, url: str, body: dict | None = None) -> tuple[int, dict]:
     data = json.dumps(body).encode() if body is not None else None
     req = urllib.request.Request(url, data=data, method=method, headers={
-        "Authorization": f"Bearer {KEY}", "Content-Type": "application/json"})
+        "Authorization": f"Bearer {KEY}", "Content-Type": "application/json",
+        # Cloudflare vor dify.clan-img.net sperrt den Standard-User-Agent von Python (Fehler 1010)
+        "User-Agent": "clan-img-docs-action/1.0 (+https://github.com/Clan-IMG/docs)", "Accept": "application/json"})
     try:
         with urllib.request.urlopen(req, timeout=60) as res:
             raw = res.read()

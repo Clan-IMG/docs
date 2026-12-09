@@ -21,6 +21,6 @@ jobs:
         env:
           DIFY_API_URL: https://dify.clan-img.net/v1
           DIFY_DATASET_ID: 25a33eb6-f2ee-4b0f-a0e9-31e71eb614fb
-          # Secret bevorzugt; als Variable angelegt geht es auch (dann aber im Klartext in den Einstellungen sichtbar)
-          DIFY_KNOWLEDGE_API_KEY: ${{ secrets.DIFY_KNOWLEDGE_API_KEY || vars.DIFY_KNOWLEDGE_API_KEY }}
+          # nur als Secret – Variablen stehen im Klartext im (öffentlichen) Action-Log
+          DIFY_KNOWLEDGE_API_KEY: ${{ secrets.DIFY_KNOWLEDGE_API_KEY }}
         run: python3 .github/scripts/dify_wissen.py
