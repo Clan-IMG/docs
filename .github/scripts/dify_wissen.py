@@ -72,7 +72,7 @@ def create(name: str, text: str) -> tuple[int, dict]:
 
 def main() -> None:
     if not KEY:
-        sys.exit("Secret DIFY_KNOWLEDGE_API_KEY fehlt (Settings → Secrets and variables → Actions)")
+        sys.exit("DIFY_KNOWLEDGE_API_KEY fehlt in der Umgebung „sync“ (Settings → Environments → sync → Secrets)")
     wanted = files()
     if not wanted:
         sys.exit("Keine Markdown-Dateien gefunden – nichts geändert")

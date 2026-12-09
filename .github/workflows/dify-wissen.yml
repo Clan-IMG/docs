@@ -1,5 +1,5 @@
 # Bei jedem Push auf main: alle Markdown-Dateien ins Dify-Wissen „Clan IMG Wissen“ übertragen.
-# Schlüssel nur als Repository-Secret DIFY_KNOWLEDGE_API_KEY (Settings → Secrets and variables → Actions).
+# Schlüssel in der Umgebung „sync“ (Settings → Environments → sync) als Secret DIFY_KNOWLEDGE_API_KEY.
 name: Dify-Wissen aktualisieren
 
 on:
@@ -14,11 +14,13 @@ concurrency:
 jobs:
   sync:
     runs-on: ubuntu-latest
+    environment: sync
     steps:
       - uses: actions/checkout@v4
       - name: Dateien nach Dify übertragen
         env:
           DIFY_API_URL: https://dify.clan-img.net/v1
           DIFY_DATASET_ID: 25a33eb6-f2ee-4b0f-a0e9-31e71eb614fb
-          DIFY_KNOWLEDGE_API_KEY: ${{ secrets.DIFY_KNOWLEDGE_API_KEY }}
+          # Secret bevorzugt; als Variable angelegt geht es auch (dann aber im Klartext in den Einstellungen sichtbar)
+          DIFY_KNOWLEDGE_API_KEY: ${{ secrets.DIFY_KNOWLEDGE_API_KEY || vars.DIFY_KNOWLEDGE_API_KEY }}
         run: python3 .github/scripts/dify_wissen.py
