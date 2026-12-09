@@ -14,7 +14,7 @@ Sobald du die Zusammenfassung bestätigt hast („Anfrage absenden“), liegt de
 
 ## Wann bekomme ich einen Preis?
 
-Erst nachdem das Team deinen Auftrag geprüft und mit dir besprochen hat – als Angebot im Chat. Vorher kann niemand, auch Sunny nicht, einen verbindlichen Preis nennen.
+Erst nachdem das Team deinen Auftrag geprüft und mit dir besprochen hat – als Angebot im Chat. Vorher gibt es keinen verbindlichen Preis.
 
 ## Wann ist mein Bau fertig?
 
