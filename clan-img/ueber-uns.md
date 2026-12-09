@@ -6,7 +6,7 @@ Clan IMG (kurz IMG) ist ein Bauclan auf OPSUCHT.NET, dem größten deutschen Min
 
 ## Wer hat Clan IMG gegründet?
 
-Clan IMG wurde von SkyCryGaming und WrobeXX gegründet. Beide spielen seit mehreren Jahren auf OPSUCHT. Weitergespielt haben sie vor allem, weil sie etwas Schönes aufgebaut hatten, das sie nicht einfach zurücklassen wollten. Schnell war klar: Mit dem Bauen geht es weiter. So entstand der Clan, und er wächst seitdem.
+Clan IMG wurde von SkyCryGaming und WrobelXXL gegründet. Beide spielen seit mehreren Jahren auf OPSUCHT. Weitergespielt haben sie vor allem, weil sie etwas Schönes aufgebaut hatten, das sie nicht einfach zurücklassen wollten. Schnell war klar: Mit dem Bauen geht es weiter. So entstand der Clan, und er wächst seitdem.
 
 ## Wie groß ist Clan IMG?
 
